@@ -1,0 +1,13 @@
+[package]
+name = "newstroke"
+version = "0.1.0"
+edition = "2021"
+description = "A complete, ready-to-use generic stroke (vector) font: the public-domain NewStroke font decoded into the `glyph` provider contract. Per-glyph stroke geometry + metrics, consumable by any text or graphics consumer."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+
+[dependencies]
+# The glyph-provider contract. This crate depends ONLY on the contract (which has no deps).
+glyph = { git = "https://github.com/codepaws/crate_glyph" }
+
+[dev-dependencies]
